@@ -20,11 +20,7 @@ const router = useRouter()
     <div class="hero-content">
       <div class="hero-brand-row">
         <span class="hero-icon" aria-hidden="true">
-          <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
-            <rect x="0.5" y="0.5" width="63" height="63" rx="12" fill="none" stroke="#FFFFFF"/>
-            <path d="M46 18 26 38l-4 6 6-4 20-20-2-2z" fill="#FFFFFF"/>
-            <path d="M46 18l-4-4-6 6h5l5 5v-7z" fill="#FFFFFF" opacity="0.6"/>
-          </svg>
+          <img src="/logo-edit.jpg" alt="" />
         </span>
         <span class="hero-sbr">СБР</span>
         <h1 class="hero-title">Сервис бронирования ресурсов</h1>
@@ -73,7 +69,8 @@ const router = useRouter()
 }
 .hero-content { position: relative; width: 100%; max-width: 1240px; margin: 0 auto; padding: 40px 32px; z-index: 2; }
 .hero-brand-row { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
-.hero-icon { display: inline-flex; color: #fff; margin-top: -28px; }
+.hero-icon { display: inline-flex; margin-top: -28px; }
+.hero-icon img { width: 56px; height: 56px; border-radius: 6px; object-fit: cover; }
 .hero-sbr { font-size: 128px; font-weight: 600; color: #fff; line-height: 0.9; text-shadow: 0 2px 20px rgba(0,0,0,0.4); }
 .hero-title { font-size: 40px; font-weight: 400; color: #fff; text-align: left; line-height: 1.05; max-width: 560px; text-shadow: 0 2px 16px rgba(0,0,0,0.4); }
 .hero-actions { display: flex; gap: 24px; justify-content: center; margin-top: 44px; }

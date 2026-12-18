@@ -18,11 +18,7 @@ function isActive(key) {
 <template>
   <nav class="sbr-nav" aria-label="Основная навигация">
     <div class="nav-logo" aria-hidden="true">
-      <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
-        <rect x="0.5" y="0.5" width="63" height="63" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.9"/>
-        <path d="M46 18 26 38l-4 6 6-4 20-20-2-2z" fill="#FFFFFF"/>
-        <path d="M46 18l-4-4-6 6h5l5 5v-7z" fill="#FFFFFF" opacity="0.6"/>
-      </svg>
+      <img src="/logo-edit.jpg" alt="" />
     </div>
     <ul class="nav-links">
       <li v-for="item in items" :key="item.key">
@@ -53,7 +49,7 @@ function isActive(key) {
   z-index: 5;
 }
 .nav-logo { display: flex; align-items: center; flex-shrink: 0; }
-.nav-logo svg { width: 56px; height: 56px; }
+.nav-logo img { width: 56px; height: 56px; border-radius: 6px; object-fit: cover; }
 .nav-links {
   display: flex;
   list-style: none;
@@ -85,7 +81,7 @@ function isActive(key) {
   .sbr-nav { padding: 0 24px; min-height: 64px; }
   .nav-links { gap: 22px; }
   .nav-link { font-size: 18px; }
-  .nav-logo svg { width: 40px; height: 40px; }
+  .nav-logo img { width: 40px; height: 40px; }
 }
 @media (max-width: 560px) {
   .sbr-nav { padding: 0 12px; }
