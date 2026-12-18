@@ -7,21 +7,15 @@ const router = useRouter()
 
 <!--
   Герой по макету Figma «Redesign» (СБР — Сервис бронирования ресурсов).
-  Фон — тёмно-изумрудный интерьер переговорной, нарисованный CSS (потолок, светильник,
-  стол, окна, стены), поверх — СБР, кнопки и рыбатекст. Внизу — навигация.
+  Фон — фото переговорной из макета, поверх — СБР, кнопки и рыбатекст. Внизу — навигация.
 -->
 <template>
   <section class="hero">
-    <!-- CSS-интерьер переговорной -->
-    <div class="interior" aria-hidden="true">
-      <div class="wall"></div>
-      <div class="window"></div>
-      <div class="plant"></div>
-      <div class="table"></div>
-      <div class="rug"></div>
-      <div class="lamp-ring"></div>
+    <!-- Фон: фото переговорной из макета -->
+    <div class="hero-photo" aria-hidden="true">
+      <img src="/bg-meeting.jpg" alt="" />
+      <div class="hero-dim"></div>
     </div>
-    <div class="hero-dim"></div>
 
     <div class="hero-content">
       <div class="hero-brand-row">
@@ -63,57 +57,19 @@ const router = useRouter()
   padding-bottom: 84px;
   background: linear-gradient(180deg, #0d2a23 0%, #0a221c 55%, #081c17 100%);
 }
-/* CSS-интерьер */
-.interior { position: absolute; inset: 0; }
-.wall {
-  position: absolute; inset: 0;
-  background: linear-gradient(160deg, #12342b 0%, #0c2a23 55%, #09221c 100%);
-}
-.window {
-  position: absolute;
-  left: 8%; top: 16%; bottom: 12%; width: 18%;
-  background: linear-gradient(160deg, #d8ece6 0%, #9fc9bf 60%, #7fb0a4 100%);
-  opacity: 0.85;
-  border-radius: 6px;
-  box-shadow: inset 0 0 60px rgba(255,255,255,0.35);
-}
-.plant {
-  position: absolute;
-  left: 6.5%; bottom: 10%; width: 60px; height: 120px;
-  background: radial-gradient(circle at 50% 20%, #3d6b5a, #1d453b);
-  border-radius: 50% 50% 10% 10% / 60% 60% 10% 10%;
-}
-.table {
-  position: absolute;
-  left: 16%; right: 12%; top: 48%; height: 34px;
-  background: linear-gradient(180deg, #1b3a32, #102d26);
-  transform: perspective(500px) rotateX(18deg);
-}
-.rug {
-  position: absolute;
-  left: 22%; right: 18%; top: 56%; bottom: 6%;
-  background:
-    radial-gradient(circle at 30% 40%, rgba(134,174,170,0.22), transparent 40%),
-    radial-gradient(circle at 70% 60%, rgba(255,255,255,0.08), transparent 45%),
-    #155045;
-  border-radius: 40% 40% 30% 30% / 20% 20% 10% 10%;
-}
-.lamp-ring {
-  position: absolute;
-  left: 50%; top: 8%;
-  width: 300px; height: 54px;
-  transform: translateX(-50%);
-  border: 10px solid #cfe9e0;
-  border-radius: 50%;
-  box-shadow: 0 0 40px rgba(180, 230, 215, 0.5);
-  clip-path: inset(0 0 30% 0);
-  opacity: 0.55;
+/* Фон-фото переговорной */
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 .hero-dim {
   position: absolute; inset: 0;
   background:
-    radial-gradient(1000px 480px at 50% 24%, rgba(12,32,26,0.25) 0%, transparent 62%),
-    linear-gradient(180deg, rgba(8,24,19,0.55) 0%, rgba(8,22,18,0.45) 45%, rgba(6,18,15,0.92) 100%);
+    radial-gradient(1000px 480px at 50% 26%, rgba(12,32,26,0.18) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(8,24,19,0.62) 0%, rgba(8,22,18,0.5) 45%, rgba(6,18,15,0.92) 100%);
 }
 .hero-content { position: relative; width: 100%; max-width: 1240px; margin: 0 auto; padding: 40px 32px; z-index: 2; }
 .hero-brand-row { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
