@@ -18,7 +18,7 @@ function isActive(key) {
 <template>
   <nav class="sbr-nav" aria-label="Основная навигация">
     <div class="nav-logo" aria-hidden="true">
-      <img src="/logo-edit.jpg" alt="" />
+      <img src="/logo-edit-v2.jpg" alt="" />
     </div>
     <ul class="nav-links">
       <li v-for="item in items" :key="item.key">

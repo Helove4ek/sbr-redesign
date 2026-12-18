@@ -20,7 +20,7 @@ const router = useRouter()
     <div class="hero-content">
       <div class="hero-brand-row">
         <span class="hero-icon" aria-hidden="true">
-          <img src="/logo-edit.jpg" alt="" />
+          <img src="/logo-edit-v2.jpg" alt="" />
         </span>
         <span class="hero-sbr">СБР</span>
         <h1 class="hero-title">Сервис бронирования ресурсов</h1>
