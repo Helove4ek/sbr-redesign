@@ -1,10 +1,5 @@
-<script setup>
-import AppNav from './components/AppNav.vue'
-</script>
-
 <template>
   <div class="app">
-    <AppNav />
     <main class="app-main">
       <router-view />
     </main>
