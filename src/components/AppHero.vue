@@ -74,7 +74,8 @@ const router = useRouter()
 .hero-sbr { font-size: 128px; font-weight: 600; color: #fff; line-height: 0.9; text-shadow: 0 2px 20px rgba(0,0,0,0.4); }
 .hero-title { font-size: 40px; font-weight: 400; color: #fff; text-align: left; line-height: 1.05; max-width: 560px; text-shadow: 0 2px 16px rgba(0,0,0,0.4); }
 .hero-actions { display: flex; gap: 24px; justify-content: center; margin-top: 44px; }
-.pill-light { background: #fff; color: #000; }
+.pill-light { background: #fff; color: #000; border: none; outline: none; box-shadow: 0 0 14px rgba(255,255,255,0.5), 0 0 34px rgba(255,255,255,0.2); }
+.pill-light:hover { box-shadow: 0 0 20px rgba(255,255,255,0.7), 0 0 48px rgba(255,255,255,0.3); }
 .pill-wide { padding: 0 40px; }
 .hero-text { color: #fff; font-size: 24px; line-height: 1.5; max-width: 920px; margin: 40px auto 0; text-shadow: 0 1px 12px rgba(0,0,0,0.5); }
 
